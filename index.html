@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ever Green Dairy - Fresh Dairy Products</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <h1>Ever <span>Green</span> Dairy</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <!-- <li><a href="#about">About Us</a></li> -->
+                    <li><a href="#footer">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="cart-icon" id="cartIcon">
+                <i class="fas fa-shopping-cart" style="font-size: 1.5rem;"></i>
+                <span class="cart-count">0</span>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="container">
+            <h2>Fresh Dairy Delivered to Your Doorstep</h2>
+            <p>Experience the pure taste of nature with our farm-fresh dairy products. From creamy milk to delicious curd, we bring quality to your table.</p>
+            <a href="#products" class="btn">Shop Now</a>
+        </div>
+    </section>
+
+    <section id="products">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Products</h2>
+            </div>
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be loaded by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <div class="modal" id="cartModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <h2 class="modal-title">Your Cart</h2>
+            <div class="cart-items" id="cartItems">
+                <!-- Cart items will be loaded by JavaScript -->
+            </div>
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotal">₹0</span>
+            </div>
+            <button class="btn btn-primary" id="checkoutBtn" style="width: 100%;">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Ever Green Dairy</h3>
+                    <p>Providing fresh, high-quality dairy products since 2020. Our commitment is to deliver nature's goodness to your family.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <!-- <li><a href="#about">About Us</a></li> -->
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Customer Care</h3>
+                    <ul class="footer-links">
+                        <li><a href="assurence.html#privacyPolicy" id="privacyLink">Privacy Policy</a></li>
+                        <li><a href="assurence.html#refundPolicy" id="refundLink">Refund Policy</a></li>
+                        <li><a href="assurence.html#shippingPolicy" id="shippingLink">Shipping Policy</a></li>
+                        <li><a href="assurence.html#termsOfService" id="termsLink">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <ul class="footer-links">
+                        <!-- <li><i class="fas fa-map-marker-alt"></i> 123 Dairy Farm Rd, Green Valley</li> -->
+                        <li><i class="fas fa-phone"></i> +91 83676 75552</li>
+                        <li><i class="fas fa-phone"></i> +91 76758 95116</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Premium milk products franchise • Established 2020 | All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
